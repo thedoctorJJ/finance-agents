@@ -1,0 +1,5 @@
+autogen-agentchat
+autogen-ext
+python-dotenv
+PyPDF2  # for PDF reading functionality
+markitdown 

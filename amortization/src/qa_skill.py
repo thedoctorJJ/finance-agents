@@ -3,7 +3,7 @@ from autogen_agentchat.messages import TextMessage
 from autogen_agentchat.ui import Console
 from autogen_core import CancellationToken
 from autogen_ext.models.openai import OpenAIChatCompletionClient
-from src.tools.tools_read_pdf import read_pdf, read_pdf_and_answer_questions
+from tools.tools_read_pdf import read_pdf, read_pdf_and_answer_questions
 from dotenv import load_dotenv
 import os
 import asyncio
